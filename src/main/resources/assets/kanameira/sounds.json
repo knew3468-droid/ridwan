@@ -1,0 +1,14 @@
+{
+  "ui.click": {
+    "sounds": ["kanameira:ui/click"]
+  },
+  "ui.open": {
+    "sounds": ["kanameira:ui/open"]
+  },
+  "ui.close": {
+    "sounds": ["kanameira:ui/close"]
+  },
+  "ui.tab": {
+    "sounds": ["kanameira:ui/tab"]
+  }
+}

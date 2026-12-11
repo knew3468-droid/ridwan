@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "kanameira",
+  "version": "${version}",
+  "name": "Kana Meira",
+  "description": "Standalone lightweight YouTube Music, Live Audio (TikTok/YT Live), Pinterest 2-Stage Discovery, Local Photo HUD Pin, Offline Minecraft Wiki & 3D Small/Baby Mob Cosmetics for Minecraft 1.21.11 (Zalith Launcher).",
+  "authors": [
+    "Kana Meira"
+  ],
+  "icon": "assets/kanameira/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.kanameira.KanaMeiraClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
