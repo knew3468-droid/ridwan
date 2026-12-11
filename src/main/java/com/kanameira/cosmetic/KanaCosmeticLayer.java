@@ -123,7 +123,7 @@ public class KanaCosmeticLayer extends FeatureRenderer<PlayerEntityRenderState, 
             }
             AXO_STATE.inWaterValue = 1.0f;
             AXO_STATE.onGroundValue = 0.0f;
-            AXO_STATE.movingValue = 0.35f;
+            AXO_STATE.isMovingValue = 0.35f;
             AXO_STATE.playingDeadValue = 0.0f;
             AXO_STATE.age = (float) (timeSec * 20.0);
             axolotlModel.setAngles(AXO_STATE);
